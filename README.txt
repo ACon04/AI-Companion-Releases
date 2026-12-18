@@ -1,11 +1,26 @@
 AI COMPANION v0.9.6
 Your AI. Your stories. Your freedom.
-Windows x64 | First-time installation and local AI guide
+Windows x64 | Public Beta | Installation and local AI guide
 ================================================================
+
+DOWNLOAD AND COMMUNITY
+  GitHub: https://github.com/ACon04/AI-Companion-Releases/releases
+  Discord: https://discord.gg/rd6gvZf5zX
 
 WELCOME
 
-AI Companion is a local-first desktop application with three modes:
+AI Companion is a free, local-first Windows application built
+for people who enjoy AI roleplay and interactive storytelling.
+Inspired by experiences such as Character.AI and AI Dungeon,
+the project aims to make self-hosted AI accessible without
+mandatory subscriptions, paid context upgrades or donations.
+
+AI Companion is not itself an AI model. It gives compatible
+models running through Ollama character definitions, writing
+instructions, conversation context and relevant story cards.
+You choose the model and shape the experience.
+
+It offers three dedicated modes:
   Companion - personal AI characters and individual conversations.
   Roleplay  - character-driven scenarios, dialogue and story cards.
   Adventure - interactive stories, world building and exploration.
@@ -18,6 +33,25 @@ is needed to download the software and models initially.
 
 You do not need Python or programming experience to use the
 Windows installer.
+
+WHAT MAKES AI COMPANION DIFFERENT
+
+  - Custom AI companions, roleplay scenarios and adventures.
+  - Writing instructions, triggered story cards and model settings.
+  - Custom portraits, images, animated GIFs, MP4 backgrounds,
+    video-folder playlists and fullscreen viewing.
+  - Local model choice and configurable context length.
+  - Optional mobile browser access on a trusted home network.
+  - Export, replay and local backup tools.
+  - Free official feature updates are the project's intention;
+    donations are entirely optional.
+
+With local models, AI responses are generated on your computer.
+Local AI still requires hardware, electricity and storage.
+Model quality, speed and usable context depend on the model
+and your hardware; prompts cannot guarantee perfect memory
+or replies. AI Companion is an independent project and is not
+affiliated with Character.AI, AI Dungeon or Ollama.
 
 CONTENTS
   1. Minimum system requirements
@@ -73,7 +107,8 @@ The desktop installer is for Windows x64, not a native phone app.
 2. INSTALL AI COMPANION
 ----------------------------------------------------------------
 
-1. Go to the maintainer's official GitHub repository, then Releases.
+1. Open the official release page:
+       https://github.com/ACon04/AI-Companion-Releases/releases
 2. Under the v0.9.6 release's Assets, download:
        AI-Companion-v0.9.6-Setup.exe
    Do not download the automatically generated "Source code" archive
@@ -315,12 +350,31 @@ Updating AI Companion:
   Back up the library, close the desktop app, stop any mobile host,
   then use the new official installer. Check that your data remains.
 
-For help, feature suggestions or source access, contact the
-maintainer through the AI Companion community Discord. Donations
-are optional and are not required for using the application.
-Source access and redistribution of the app are subject to the
-maintainer's stated terms; this guide does not grant a license.
-Third-party software and model licenses apply separately.
+JOIN THE AI COMPANION COMMUNITY
+  https://discord.gg/rd6gvZf5zX
+
+Our Discord is open to beginners and experienced local AI users.
+Find setup guidance, official release information and help.
+Tutorial videos are being prepared for the community.
+
+Share companion and scenario exports, adventures, character
+story cards and other cards (locations, classes, factions, etc.)
+in the dedicated creation forums. Use the development forums
+to suggest features, report bugs and discuss community mods.
+Read channel rules before posting and check mod compatibility
+and source where available; mods are unofficial.
+
+Donations are optional and are not required for using the
+application, accessing official features or participating in
+the community. Feedback is welcome; feature requests are not
+guarantees of implementation.
+
+The public GitHub repository distributes releases and
+documentation. Request source access and applicable permissions
+through the Discord source-code channel. Source access and
+redistribution are subject to the maintainer's stated terms;
+this guide does not grant a license. Third-party software
+and model licenses apply separately.
 
 Official Ollama documentation:
   https://docs.ollama.com/windows
@@ -329,4 +383,4 @@ Official Ollama documentation:
   https://huggingface.co/docs/hub/ollama
 
 ================================================================
-Enjoy creating your own world!
+Your AI. Your stories. Your freedom.
