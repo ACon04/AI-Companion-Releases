@@ -2,15 +2,33 @@
 
 **Your AI. Your stories. Your freedom.**
 
-AI Companion is a free-to-use, local-first Windows application for personal AI characters, roleplay and interactive adventures. Create your own characters and worlds, choose compatible local AI models, and make the experience yours.
+AI Companion is a free, local-first Windows application for AI roleplay, personal AI characters and interactive storytelling. It is designed for people looking for a self-hosted alternative to services such as Character.AI and AI Dungeon: an experience built around your own AI models, your creativity and your control.
 
-**Current release: v0.9.6 · Windows x64**
+**v0.9.6 · Public Beta · Windows x64**
+
+**[Download AI Companion](https://github.com/ACon04/AI-Companion-Releases/releases)** · **[Join our Discord community](https://discord.gg/rd6gvZf5zX)** · **[Installation guide](#first-time-installation)**
 
 ![AI Companion home screen showing Companion, Roleplay and Adventure](03-home.webp)
 
+## Why AI Companion exists
+
+AI Companion began with a love of AI roleplay and interactive storytelling, and a belief that these experiences should be accessible without mandatory subscriptions. Many people already have computers capable of running their own language models. Our goal is to make that option easier to understand, configure and enjoy.
+
+AI Companion is not a new language model. It is a purpose-built application that connects to Ollama and supplies the selected model with character definitions, writing instructions, relevant story cards and conversation context. It organizes the experience into three dedicated modes, with tools for creation, customization and immersion.
+
+- **Creative freedom:** Choose compatible local models, write your own characters and scenarios, and configure context length to suit your hardware and the model.
+- **Accessibility:** No required AI Companion subscription, paid context upgrades or donations. Official feature updates are intended to remain free.
+- **Privacy by design:** With a locally downloaded model and local Ollama, AI responses are generated on your computer. You decide what to share with the community.
+- **More than a chat window:** Personalize your experience with images, animated GIFs, MP4 video backgrounds, and video-folder playlists.
+- **Community:** Share creations, learn how to set up local AI, suggest features, report bugs and discover community modifications.
+
+Local AI does have trade-offs. You supply the hardware, electricity and storage; speed, writing quality and supported context length vary by model and computer. Prompts and story cards guide model behavior but cannot guarantee perfect memory or responses. A cloud-hosted service can still be more convenient for people who do not want to run their own models.
+
+AI Companion is an independent project, not affiliated with Character.AI, AI Dungeon or Ollama.
+
 ## Download
 
-1. Open the **Releases** section of this repository.
+1. Open the **[Releases](https://github.com/ACon04/AI-Companion-Releases/releases)** section of this repository.
 2. Select **v0.9.6**.
 3. Under **Assets**, download **`AI-Companion-v0.9.6-Setup.exe`**.
 4. Follow the installation and configuration guide below.
@@ -27,7 +45,14 @@ A plain-text copy of this guide is available in [README.txt](README.txt).
 | **Roleplay** | Define the AI character and your character, write an opening passage, add triggers and story cards, and play character-driven scenarios. |
 | **Adventure** | Build worlds and reusable scenarios, use triggered story cards, and shape the narrative with Do, Say, Story and Continue. |
 
-Customize your appearance and media, replay scenarios from their original opening, share character and scenario definitions, back up your library, and optionally use the desktop's mobile access feature on a trusted home network.
+## Features at a glance
+
+- **Immersive customization:** Custom portraits, image and animated GIF backgrounds, MP4 background playback, video-folder playlists and fullscreen viewing.
+- **Dedicated creation tools:** Character personalities and histories, reusable roleplay scenarios, triggered story cards and interactive adventure controls.
+- **Local model selection:** Use different compatible Ollama models for each mode, or share one model across all three. Adjust context length without purchasing an application tier.
+- **Mobile browser access:** Continue using the desktop-hosted experience from a phone on the same trusted private network. The PC runs the AI; this is not a standalone mobile app.
+- **Sharing and replay:** Export companions, scenarios and story cards, restart scenarios from their original opening, and back up your local library.
+- **Beginner-friendly onboarding:** Windows installer, model connection checks, a setup wizard and copy-ready model download commands.
 
 Local models do not require an AI subscription or API key. Ollama and models are installed separately. You do not need Python or coding knowledge to use the Windows installer.
 
@@ -283,12 +308,21 @@ This is a local browser interface, not a separate mobile application. HTTP is un
 
 ## Community, support and source access
 
-AI Companion is intended to be free to use without an obligatory donation or a paid AI subscription. Feature suggestions, bug reports and community-created content are welcome.
+**[Join the official AI Companion Discord](https://discord.gg/rd6gvZf5zX)**
 
-For support, source access or community information, contact the maintainer through the AI Companion community Discord. This download repository may contain documentation and release files rather than the complete application source.
+The community is open! Everyone is welcome, whether you are new to local AI or already experienced with running models. The creator is also preparing step-by-step tutorial videos for the server.
+
+- **Getting started & downloads:** Setup guidance, official release information and help getting your first model running.
+- **Community creations:** Dedicated forums for companions, roleplay scenarios, adventures, character story cards and other story cards (locations, classes, factions and more). Share your exports and discuss creations with their authors.
+- **Development:** Suggest features, report bugs, request source access and discuss independent community mods. Please read the relevant channel rules before posting or installing anything.
+- **Announcements & updates:** Follow the project's progress and new official releases.
+
+AI Companion is free to use. Donations are entirely optional and are not required to access official application features or participate in the community. Feedback is welcome; feature requests do not guarantee implementation.
+
+This repository distributes public releases and documentation, rather than necessarily containing the complete application source. Contact the maintainer through the Discord source-code channel for source access and applicable permissions. Community mods are unofficial; review their source where available, check compatibility and back up your data before installing.
 
 The app is distributed under the maintainer's stated terms; this guide does not grant a software license. Ollama, bundled dependencies and third-party AI models have their own license terms. Refer to the installed third-party notices and model pages for details.
 
 ---
 
-**Enjoy creating your own world!**
+**Your AI. Your stories. Your freedom.**
