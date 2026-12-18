@@ -6,7 +6,7 @@ AI Companion is a free, local-first Windows application for AI roleplay, persona
 
 **v0.9.6 · Public Beta · Windows x64**
 
-**[Download AI Companion](https://github.com/ACon04/AI-Companion-Releases/releases)** · **[Join our Discord community](https://discord.gg/rd6gvZf5zX)** · **[Installation guide](#first-time-installation)**
+**[Download AI Companion](https://github.com/ACon04/AI-Companion-Releases/releases)** · **[Join our Discord community](https://discord.gg/rd6gvZf5zX)** · **[Installation guide](#first-time-installation)** · **[Support development (optional)](https://ko-fi.com/trashboxart)**
 
 ![AI Companion home screen showing Companion, Roleplay and Adventure](03-home.webp)
 
@@ -322,6 +322,12 @@ AI Companion is free to use. Donations are entirely optional and are not require
 This repository distributes public releases and documentation, rather than necessarily containing the complete application source. Contact the maintainer through the Discord source-code channel for source access and applicable permissions. Community mods are unofficial; review their source where available, check compatibility and back up your data before installing.
 
 The app is distributed under the maintainer's stated terms; this guide does not grant a software license. Ollama, bundled dependencies and third-party AI models have their own license terms. Refer to the installed third-party notices and model pages for details.
+
+## ☕ Support development (optional)
+
+If AI Companion has made your roleplaying experience more enjoyable and you would like to support its continued development, you can [buy the creator a coffee on Ko-fi](https://ko-fi.com/trashboxart).
+
+Donations are appreciated, never expected. They do not unlock exclusive application features, updates or community access. Using the app, sharing creations, reporting bugs and offering feedback are valuable ways to support the project too.
 
 ---
 
