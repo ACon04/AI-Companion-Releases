@@ -6,6 +6,7 @@ Windows x64 | Public Beta | Installation and local AI guide
 DOWNLOAD AND COMMUNITY
   GitHub: https://github.com/ACon04/AI-Companion-Releases/releases
   Discord: https://discord.gg/rd6gvZf5zX
+  Optional support: https://ko-fi.com/trashboxart
 
 WELCOME
 
@@ -375,6 +376,17 @@ through the Discord source-code channel. Source access and
 redistribution are subject to the maintainer's stated terms;
 this guide does not grant a license. Third-party software
 and model licenses apply separately.
+
+OPTIONAL SUPPORT
+
+If you enjoy AI Companion and would like to support its continued
+development, you can buy the creator a coffee:
+  https://ko-fi.com/trashboxart
+
+Donations are appreciated, never expected. They do not unlock
+exclusive application features, updates or community access.
+Sharing creations, reporting bugs and offering feedback also
+help the project grow.
 
 Official Ollama documentation:
   https://docs.ollama.com/windows
